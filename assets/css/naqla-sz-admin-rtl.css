@@ -1,0 +1,15 @@
+/* Naqla Store Migrator for Salla & Zid — Arabic RTL Stylesheet */
+.naqla-sz-app[dir="rtl"] {
+	font-family: "Cairo", "Tajawal", Tahoma, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	text-align: right;
+}
+
+.naqla-sz-app[dir="rtl"] .naqla-sz-table th,
+.naqla-sz-app[dir="rtl"] .naqla-sz-table td {
+	text-align: right;
+}
+
+.naqla-sz-app[dir="rtl"] .naqla-sz-toast-area {
+	right: auto;
+	left: 24px;
+}
